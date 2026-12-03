@@ -1,0 +1,143 @@
+{
+  "fleet": [
+    {
+      "id": "E1",
+      "meters": [
+        "total"
+      ]
+    },
+    {
+      "id": "E2",
+      "meters": [
+        "total",
+        "action"
+      ]
+    }
+  ],
+  "counters": [
+    {
+      "id": "q1",
+      "unit": "E1",
+      "boot": "x",
+      "site": "A",
+      "total": 100,
+      "at": 8
+    },
+    {
+      "id": "q2",
+      "unit": "E2",
+      "boot": "y",
+      "site": "B",
+      "total": 72,
+      "action": 19,
+      "at": 13
+    },
+    {
+      "id": "q3",
+      "unit": "E1",
+      "boot": "z",
+      "site": "B",
+      "total": 4,
+      "at": 14
+    },
+    {
+      "id": "q4",
+      "unit": "E1",
+      "boot": "x",
+      "site": "A",
+      "total": 106,
+      "at": 10
+    }
+  ],
+  "mode": [
+    {
+      "unit": "E1",
+      "site": "A",
+      "kind": "self-check",
+      "span": [
+        8,
+        9
+      ]
+    },
+    {
+      "unit": "E1",
+      "site": "A",
+      "kind": "loaded",
+      "span": [
+        9,
+        10
+      ]
+    }
+  ],
+  "vouchers": [
+    {
+      "id": "v1",
+      "pack": "lease",
+      "dock": "A",
+      "scope": "A",
+      "grant": 9,
+      "used": 4
+    },
+    {
+      "id": "v2",
+      "pack": "lease",
+      "dock": "B",
+      "scope": "B",
+      "grant": 5,
+      "used": 2
+    }
+  ],
+  "handoffs": [
+    {
+      "id": "r1",
+      "kind": "sent",
+      "unit": "E1",
+      "at": 11,
+      "site": "A",
+      "addons": []
+    },
+    {
+      "id": "r2",
+      "kind": "arrived",
+      "unit": "E1",
+      "at": 13,
+      "site": "B",
+      "addons": []
+    }
+  ],
+  "packages": [
+    {
+      "id": "lease",
+      "units": [
+        "E1",
+        "E2"
+      ],
+      "total": 14,
+      "reserved": [
+        {
+          "unit": "E2",
+          "quantity": 3,
+          "canStop": false
+        }
+      ]
+    }
+  ],
+  "quotaReturns": [
+    {
+      "id": "rt1",
+      "voucher": "v1",
+      "kind": "reported",
+      "site": "A",
+      "used": 4,
+      "at": 12
+    },
+    {
+      "id": "rt2",
+      "voucher": "v1",
+      "kind": "freeze",
+      "site": "A",
+      "used": 6,
+      "at": 17
+    }
+  ]
+}
